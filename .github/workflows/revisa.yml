@@ -1,0 +1,31 @@
+# Lee el aporte y dice si el formato está bien. No tiene claves, solo puede leer, y no ejecuta nada de lo que mandan:
+# corre el programa de la rama principal y mira el aporte desde el historial. NO cambiar a pull_request_target.
+name: revisa
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: revisa-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  formato:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Revisar
+        env:
+          QUIEN: ${{ github.event.pull_request.user.login }}
+          NUMERO: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          CABEZA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --quiet --no-tags origin "refs/pull/${NUMERO}/head"
+          python3 -I herramientas/revisa.py --usuario "$QUIEN" --base "$BASE" --head "$CABEZA"

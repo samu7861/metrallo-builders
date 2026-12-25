@@ -1,6 +1,6 @@
 # El permiso, versión 1
 
-Con cada aporte usted acepta esto. Lo hace al escribir `"permiso": "v1"` en los archivos del aporte y mandarlos desde su cuenta de GitHub.
+Con cada aporte usted acepta esto. Lo hace al escribir `"permiso": "v1"` en los archivos del aporte, mandarlos desde su cuenta de GitHub y dejar el comentario de aceptación en el pull request.
 
 1. **Quiénes.** Usted, la persona que manda el aporte, y Samuel Franco, el dueño de Metrallo City («Metrallo»). Metrallo puede pasarle este permiso a la empresa o persona que quede con el juego, y autorizar a las tiendas, proveedores y jugadores que hagan falta para los usos del punto 4.
 2. **De qué.** Solo de los archivos de ese aporte: la imagen, los textos o la ruta. No de lo que haga después.
@@ -23,7 +23,7 @@ Cada aporte guarda la versión del permiso con que entró. Si esto cambia, lo de
 
 This translation is only for reference. **The Spanish version above prevails.**
 
-With each contribution you accept the following. You do it by writing `"permiso": "v1"` in the contribution's files and submitting them from your GitHub account.
+With each contribution you accept the following. You do it by writing `"permiso": "v1"` in the contribution's files, submitting them from your GitHub account and leaving the acceptance comment on the pull request.
 
 1. **Who.** You, the person submitting the contribution, and Samuel Franco, the owner of Metrallo City ("Metrallo"). Metrallo may transfer this permission to the company or person that ends up with the game, and may authorize the stores, providers and players needed for the uses in section 4.
 2. **What.** Only the files of that contribution: the image, the texts or the route. Not what you make afterwards.

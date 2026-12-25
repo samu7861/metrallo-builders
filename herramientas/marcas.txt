@@ -1,13 +1,11 @@
 # Marcas de verdad que no pueden salir. No están todas: que no esté aquí no quiere decir que se pueda.
 yamaha
-honda
 suzuki
 kawasaki
 ktm
 ducati
 bmw
 bajaj
-pulsar
 akt
 renault
 chevrolet
@@ -15,6 +13,7 @@ mazda
 toyota
 ferrari
 coca cola
+cocacola
 pepsi
 postobon
 bavaria
@@ -37,8 +36,6 @@ oxxo
 mcdonalds
 kfc
 frisby
-el corral
-crepes
 juan valdez
 tigo
 movistar
@@ -47,7 +44,14 @@ terpel
 texaco
 esso
 epm
-rockstar
 gta
 atletico nacional
 independiente medellin
+
+# Estas además son palabras comunes: no se rechazan, sale un OJO y decide la persona que revisa.
+[ojo]
+honda
+pulsar
+crepes
+el corral
+rockstar

@@ -1,10 +1,10 @@
 # Metrallo Builders
 
-**Metrallo City** es un juego de motos en un Medellín inventado. Aquí la gente ayuda a hacerlo: avisos de negocios de mentiras, rutas de carreras y lo que grita la gente en la calle.
+**Metrallo City** es un juego de mundo abierto en un Medellín inventado: motos, carros, helicóptero, carreras y tombos. Aquí la gente ayuda a hacerlo: avisos de negocios de mentiras, rutas de carreras y lo que grita la gente en la calle.
 
 No hay que saber programar. Se puede hacer con una IA, y para eso están las instrucciones.
 
-*In English: help build Metrallo City, a motorcycle game set in a fictional Medellín. Point your coding agent at [AGENTS.md](AGENTS.md). Everything players read must be in Spanish, the way people talk in Medellín.*
+*In English: help build Metrallo City, an open-world game set in a fictional Medellín. Point your coding agent at [AGENTS.md](AGENTS.md). Everything players read must be in Spanish, the way people talk in Medellín.*
 
 ## Qué se gana
 Al lado de su nombre, en el juego en línea, sale **Builder.** Sube con lo que quede en el juego:

@@ -1,6 +1,6 @@
 # Instrucciones para el agente
 
-Usted ayuda a una persona a mandar **un** aporte a Metrallo City, un juego de motos en un Medellín inventado, con look de consola de 2003. Aquí no está el código del juego y no hace falta: el aporte son archivos sueltos.
+Usted ayuda a una persona a mandar **un** aporte a Metrallo City, un juego de mundo abierto en un Medellín inventado, con look de consola de 2003. Aquí no está el código del juego y no hace falta: el aporte son archivos sueltos.
 
 ## Pasos
 1. Pregúntele a la persona su usuario de GitHub, su apodo (de 2 a 18 letras) y qué quiere hacer: **aviso, ruta o frase.** Si no sabe, ofrézcale tres ideas de `TAREAS.md`.
